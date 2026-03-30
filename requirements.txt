@@ -15,7 +15,7 @@ pillow==11.0.0
 PyAudio==0.2.14
 pydantic==2.10.4
 pydantic_core==2.27.2
-Pygments==2.18.0
+Pygments==2.20.0
 python-dotenv==1.0.1
 python-socks==2.5.3
 requests==2.32.3
