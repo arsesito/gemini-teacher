@@ -11,7 +11,7 @@ markdown-it-py==3.0.0
 mdurl==0.1.2
 numpy==2.2.0
 opencv-python==4.10.0.84
-pillow==11.0.0
+pillow==12.2.0
 PyAudio==0.2.14
 pydantic==2.10.4
 pydantic_core==2.27.2
